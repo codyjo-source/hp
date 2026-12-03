@@ -1,0 +1,6 @@
+{
+  "name": "구로푸른학교 지역아동센터",
+  "description": "서로 돕고 함께 나누는 구로푸른학교 지역아동센터 홈페이지 — 센터안내, 센터장 인사말, 센터 프로그램, 오시는 길 안내",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
